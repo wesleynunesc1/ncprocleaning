@@ -8,18 +8,20 @@ export default {
     extend: {
       colors: {
         brand: {
-          bg: '#F7FBFC',
-          card: '#FFFFFF',
-          subtle: '#EAF5F6',
-          ice: '#DCEFF2',
-          teal: '#237D86',
-          tealHover: '#1B656D',
-          tealSoft: '#65AEB6',
-          navy: '#1C3543',
-          navyMuted: '#2B4A5C',
-          textSecondary: '#617581',
-          border: '#DFE9EC',
-          borderSubtle: '#EDF3F5',
+          bg: '#FBF9F5',           // Bege Claro / Warm Alabaster institucional
+          bgAlt: '#F5F0E8',        // Bege suave para seções alternadas
+          card: '#FFFFFF',         // Branco puro para elevação dos cards
+          subtle: '#E8EDF5',       // Azul-gelo suave de transição
+          ice: '#D8E2F0',          // Azul claro
+          royal: '#3D4C87',        // Azul Royal Principal (Referência The Maids)
+          royalHover: '#2E3B6E',   // Azul Royal escurecido para hover
+          royalLight: '#4B5E9E',   // Variação luminosa
+          yellow: '#F5D327',       // Amarelo Dourado das referências para estrelas/destaques
+          navy: '#152136',         // Navy Profundo para títulos e contrastes nobres
+          navyMuted: '#24344D',    // Navy corporativo
+          textSecondary: '#5A6878',// Texto secundário legível
+          border: '#E8E4DC',       // Borda bege suave
+          borderBlue: '#CBD7E8',   // Borda azul suave
         },
         navy: {
           950: '#091118',
