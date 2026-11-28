@@ -355,25 +355,27 @@
     </section>
 
     <!-- ========================================================
-         03. CLEANING SERVICES WE OFFER (The Maids Visual Reference)
+         03. CLEANING SERVICES WE OFFER (Light Baby-Blue / Ice Palette)
          - 3 columns mobile strict fidelity
          - 4 columns tablet / 5 columns desktop
-         - Blue square icons (#374A82) + Yellow lines (#F5D327)
+         - Baby-blue soft rounded icon backgrounds (#E1F1F4 / #D2EBF0)
+         - Elegant teal stroke illustrations (#237D86)
          - Centered titles underneath
-         - Interactive modal with WhatsApp direct quote link
+         - Interactive popup/mockup with WhatsApp direct quote link
          ======================================================== -->
-    <section id="services-overview" class="py-16 sm:py-20 lg:py-24 bg-white border-b border-[#DFE9EC]">
+    <section id="services-overview" class="py-16 sm:py-20 lg:py-26 bg-[#F4FAFB] border-b border-[#DFE9EC]">
       <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
 
-        <!-- Top Header & Subtitle following exact visual reference -->
+        <!-- Top Header & Subtitle in brand palette -->
         <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#D9531E] sm:text-[#C84A1A] tracking-wider uppercase font-display">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#237D86] block mb-2">Our Services Catalog</span>
+          <h2 class="text-2xl sm:text-3xl lg:text-[38px] font-extrabold text-[#1C3543] tracking-wide uppercase font-display">
             CLEANING SERVICES WE OFFER
           </h2>
-          <p class="text-xs sm:text-sm text-[#788896] italic mt-2">
+          <p class="text-xs sm:text-sm text-[#617581] italic mt-2">
             *services offered vary by location
           </p>
-          <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-gray-300 to-transparent mx-auto mt-4"></div>
+          <div class="w-20 h-[2px] bg-gradient-to-r from-transparent via-[#65AEB6] to-transparent mx-auto mt-4"></div>
         </div>
 
         <!-- 21 Services Grid: 3 cols mobile, 4 cols sm/md, 5 cols lg/xl -->
@@ -1145,11 +1147,11 @@
   </main>
 
   <!-- ========================================================
-       12. INTERACTIVE SERVICE MODAL COMPONENT (The Maids Visuals + WhatsApp Direct)
+       12. INTERACTIVE SERVICE POPUP / MOCKUP MODAL (Light Blue / WhatsApp Direct)
        ======================================================== -->
   <div id="service-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
-    <div id="modal-backdrop" class="fixed inset-0 bg-[#0F1C24]/75 backdrop-blur-sm transition-opacity"></div>
-    <div id="modal-container" class="modal-container max-w-lg w-full bg-white p-6 sm:p-8 rounded-[24px] shadow-2xl relative z-10 mx-4 max-h-[90vh] overflow-y-auto">
+    <div id="modal-backdrop" class="fixed inset-0 bg-[#0F1C24]/65 backdrop-blur-sm transition-opacity"></div>
+    <div id="modal-container" class="modal-container max-w-lg w-full bg-white p-6 sm:p-8 rounded-[28px] shadow-2xl relative z-10 mx-4 max-h-[90vh] overflow-y-auto border border-[#DCEFF2]">
       
       <!-- Close Button -->
       <button id="modal-close-btn" class="absolute top-5 right-5 p-2 rounded-full text-[#617581] hover:text-[#1C3543] hover:bg-[#EAF5F6] transition-colors focus:outline-none focus:ring-2 focus:ring-[#237D86]" aria-label="Close modal">
@@ -1158,20 +1160,27 @@
         </svg>
       </button>
 
-      <!-- Modal Badge & Titles -->
-      <div class="mb-5 pr-8">
-        <span class="text-[11px] font-bold uppercase tracking-wider text-[#237D86] block mb-1">SERVICE OVERVIEW</span>
-        <h3 id="modal-title" class="text-2xl sm:text-3xl font-extrabold text-[#1C3543] font-display">Service Name</h3>
-        <p id="modal-headline" class="text-sm font-medium text-[#237D86] italic mt-1">Subtitle</p>
+      <!-- Popup Mockup Header with Icon and Service Badge -->
+      <div class="flex items-center gap-4 mb-5 pr-8">
+        <div id="modal-icon-container" class="w-14 h-14 rounded-2xl bg-[#DCEFF2] border border-[#C5E5EB] flex items-center justify-center shrink-0 text-[#237D86] shadow-sm">
+          <!-- Populated dynamically via JS -->
+        </div>
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#237D86] block mb-0.5">SERVICE SPECIFICATIONS</span>
+          <h3 id="modal-title" class="text-2xl sm:text-3xl font-extrabold text-[#1C3543] font-display leading-tight">Service Name</h3>
+          <p id="modal-headline" class="text-xs sm:text-sm font-semibold text-[#65AEB6] mt-0.5">Subtitle</p>
+        </div>
       </div>
 
-      <!-- Service Description -->
-      <p id="modal-description" class="text-sm text-[#617581] leading-relaxed mb-6 border-y border-[#DFE9EC] py-4">
-        Description
-      </p>
+      <!-- Service Description Box (Soft Light Blue Tint) -->
+      <div class="bg-[#F4FAFB] p-4 rounded-2xl border border-[#DFE9EC] mb-6">
+        <p id="modal-description" class="text-sm text-[#465E6B] leading-relaxed">
+          Description
+        </p>
+      </div>
 
       <!-- Key Deliverables / Features List -->
-      <div class="mb-8">
+      <div class="mb-7">
         <h4 class="text-xs font-bold uppercase tracking-wider text-[#1C3543] mb-3">What Is Included</h4>
         <ul id="modal-features" class="space-y-2.5">
           <!-- Populated dynamically via JS -->
@@ -1179,13 +1188,13 @@
       </div>
 
       <!-- Action Footer with WhatsApp Direct Quote -->
-      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-4 border-t border-[#DFE9EC]">
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-5 border-t border-[#DFE9EC]">
         <a id="modal-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" 
-          class="btn-primary-teal h-12 px-6 rounded-full text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 shadow-md">
+          class="btn-primary-teal h-12 px-7 rounded-full text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 shadow-md shadow-[#237D86]/20">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
             <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.698.077-2.228-.546-1.956-.799-3.21-2.776-3.308-2.905-.098-.129-.785-1.045-.785-1.993 0-.948.497-1.414.673-1.609.176-.195.385-.245.513-.245.129 0 .257.002.368.007.12.006.279-.046.438.334.164.391.562 1.368.61 1.468.049.099.082.215.016.345-.065.13-.098.21-.194.323-.098.113-.207.253-.295.339-.1.099-.204.207-.088.406.116.199.516.852 1.109 1.38.763.679 1.405.889 1.605.989.199.099.316.082.433-.049.117-.13.501-.582.634-.781.134-.199.268-.166.451-.099.183.066 1.16.547 1.36.646.199.099.332.148.381.232.049.083.049.48-.095.885z"/>
           </svg>
-          <span>GET A FREE QUOTE</span>
+          <span>GET A FREE QUOTE ON WHATSAPP</span>
         </a>
         <button id="modal-estimate-form-btn" type="button" class="h-12 px-5 rounded-full text-xs font-bold uppercase tracking-wider text-[#237D86] hover:bg-[#EAF5F6] border border-[#DFE9EC] transition-colors">
           Online Form

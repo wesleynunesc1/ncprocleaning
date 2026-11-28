@@ -110,6 +110,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const serviceModal = document.getElementById('service-modal');
   const modalBackdrop = document.getElementById('modal-backdrop');
   const modalContainer = document.getElementById('modal-container');
+  const modalIconContainer = document.getElementById('modal-icon-container');
   const modalTitle = document.getElementById('modal-title');
   const modalHeadline = document.getElementById('modal-headline');
   const modalDescription = document.getElementById('modal-description');
@@ -127,7 +128,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     activeTriggerElement = triggerEl;
 
-    // Fill modal data
+    // Fill modal data & Icon
+    if (modalIconContainer) {
+      modalIconContainer.innerHTML = data.iconSvg;
+    }
     if (modalTitle) modalTitle.textContent = data.name;
     if (modalHeadline) modalHeadline.textContent = data.subtitle;
     if (modalDescription) modalDescription.textContent = data.description;

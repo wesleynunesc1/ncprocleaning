@@ -1,7 +1,7 @@
 // 21 Cleaning Services Data & SVG Icons
-// Fiel às referências do The Maids:
-// Fundo dos ícones: #374A82 (azul sólido elegante)
-// Traços das ilustrações: #F5D327 (amarelo dourado vivo)
+// Paleta Clean / Azul Bebê do site NC ProCleaning:
+// Fundo dos ícones: #E8F5F7 com borda #C9E8EE (azul bebê / gelo refinado)
+// Traços das ilustrações: #237D86 (teal elegante da identidade visual)
 // Título: centralizado abaixo do ícone, navy profundo #1C3543
 // Modal com botão WhatsApp para +1 (951) 219-9248 (link: https://wa.me/19512199248?text=...)
 
@@ -19,7 +19,7 @@ export const servicesList = [
       'Customized scope based on facility size and prior maintenance'
     ],
     // Borrifador + balde + vassoura
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Spray Bottle -->
       <path d="M16 26h8v16a4 4 0 01-4 4h0a4 4 0 01-4-4V26z"/>
       <path d="M19 26v-4h3l2 2"/>
@@ -50,7 +50,7 @@ export const servicesList = [
       'Transparent estimates delivered promptly'
     ],
     // Profissional de limpeza com avental e vassoura / espanador
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Person Head & Hair -->
       <circle cx="26" cy="22" r="6"/>
       <path d="M20 22c0-4 3-7 7-7s7 3 7 7"/>
@@ -79,7 +79,7 @@ export const servicesList = [
       'Restores hygiene before peak operational seasons'
     ],
     // Carrinho com produtos e baldes de limpeza + rodinhas
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Cart Frame -->
       <path d="M18 24h6v22h24"/>
       <path d="M24 34h24"/>
@@ -110,7 +110,7 @@ export const servicesList = [
       'Direct WhatsApp communication for immediate coordination'
     ],
     // Aspirador de pó vertical / canister com mangueira
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Vacuum Base & Nozzle -->
       <path d="M14 46h16l-3-4h-10l-3 4z"/>
       <path d="M22 42V18"/>
@@ -137,7 +137,7 @@ export const servicesList = [
       'Checklist tailored to commercial property manager requirements'
     ],
     // Sofá / caixa com aspirador / materiais de mudança
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Furniture / Box -->
       <path d="M16 28h22v18H16z"/>
       <path d="M16 34h22"/>
@@ -161,7 +161,7 @@ export const servicesList = [
       'Flexible agreements adapted as your square footage grows'
     ],
     // Mão com esponja e brilhos
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Hand holding sponge -->
       <path d="M14 38h14l4-4h6a4 4 0 014 4v2a4 4 0 01-4 4h-4l-4 4H14v-10z"/>
       <!-- Sponge -->
@@ -187,7 +187,7 @@ export const servicesList = [
       'Reliable, discrete after-hours or pre-opening service'
     ],
     // Fachada de pequena loja com toldo e porta
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Store Awning -->
       <path d="M16 28l4-10h24l4 10z"/>
       <path d="M16 28c0 3 3 4 5 4s5-1 5-4c0 3 3 4 5 4s5-1 5-4c0 3 3 4 5 4s5-1 5-4"/>
@@ -211,7 +211,7 @@ export const servicesList = [
       'Quick turnaround to resume normal business by Monday morning'
     ],
     // Caixa de presente com fita e laço
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Gift Box Lid -->
       <rect x="16" y="24" width="32" height="7" rx="1.5"/>
       <!-- Gift Box Body -->
@@ -235,7 +235,7 @@ export const servicesList = [
       'Building entrance glass cleaning and exterior mat care'
     ],
     // Prédio residencial / comercial com janelas em grade
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Main High-rise Building -->
       <rect x="24" y="16" width="22" height="34" rx="1"/>
       <!-- Windows Grid -->
@@ -263,7 +263,7 @@ export const servicesList = [
       'Ready-to-work hygiene standard from the first business hour'
     ],
     // Imóvel / casa com brilhos ao redor
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Roof & House -->
       <path d="M18 32l14-12 14 12"/>
       <path d="M22 30v18h20V30"/>
@@ -289,7 +289,7 @@ export const servicesList = [
       'Entrance door glass polished for high-impact curb appeal'
     ],
     // Janela com rodo de limpeza e brilhos
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Window Frame -->
       <rect x="18" y="18" width="28" height="30" rx="1.5"/>
       <!-- Squeegee Cleaning Tool -->
@@ -314,7 +314,7 @@ export const servicesList = [
       'Fast-drying methods to avoid business interruption'
     ],
     // Aspirador / extratora profissional com mangueira vertical
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Floor Head -->
       <path d="M16 48h14l-3-4h-8l-3 4z"/>
       <path d="M23 44V22"/>
@@ -339,7 +339,7 @@ export const servicesList = [
       'Direct consultation to outline exact deliverables'
     ],
     // Pano de microfibra com mão limpando superfície
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Microfiber Cloth outline -->
       <path d="M20 24c4-2 16-2 22 2s4 14 0 18-18 4-22 0-4-16 0-20z"/>
       <!-- Hand over cloth -->
@@ -359,7 +359,7 @@ export const servicesList = [
       'Discrete, professional personnel with background verification'
     ],
     // Casa / chalé com vassoura e estrelas
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- House -->
       <path d="M18 30l10-8 10 8"/>
       <path d="M20 28v16h16V28"/>
@@ -384,7 +384,7 @@ export const servicesList = [
       'Ready for immediate occupancy and official municipal inspections'
     ],
     // Casa com ferramentas cruzadas (chave de fenda + chave inglesa)
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- House Outline -->
       <path d="M20 30l12-10 12 10"/>
       <path d="M22 28v20h20V28"/>
@@ -410,7 +410,7 @@ export const servicesList = [
       'Photo documentation of any guest damage or unusual issues'
     ],
     // Sofá / cama sendo limpo com escova
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Sofa / Bed Frame -->
       <rect x="16" y="32" width="32" height="14" rx="3"/>
       <path d="M16 38h32"/>
@@ -436,7 +436,7 @@ export const servicesList = [
       'Odor neutralization leaving a crisp, clean scent'
     ],
     // Vaso sanitário + escova sanitária com bolhas
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Toilet Tank & Bowl -->
       <rect x="20" y="18" width="14" height="12" rx="1.5"/>
       <path d="M22 30h10v6c0 6-4 10-8 10h-2"/>
@@ -464,7 +464,7 @@ export const servicesList = [
       'Ideal for LEED-certified facilities and eco-conscious businesses'
     ],
     // Borrifador com folha natural gravada
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Spray Bottle -->
       <rect x="22" y="26" width="18" height="24" rx="4"/>
       <path d="M28 26v-6h6l3 3"/>
@@ -488,7 +488,7 @@ export const servicesList = [
       'Helps appliances run efficiently and prevents mold or odors'
     ],
     // Forno / micro-ondas / fogão com vassourinha
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Range Hood above -->
       <path d="M24 16h16"/>
       <path d="M20 20h24l-3-4H23l-3 4z"/>
@@ -516,7 +516,7 @@ export const servicesList = [
       'High-efficiency filtration to capture microscopic pet dander'
     ],
     // Pata de animal (paw print) com pequenos brilhos
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Main Paw Pad -->
       <path d="M32 46c-6 0-10-4-10-8 0-3 3-6 6-6s4 2 4 2 1-2 4-2 6 3 6 6c0 4-4 8-10 8z"/>
       <!-- 4 Toe Pads -->
@@ -542,7 +542,7 @@ export const servicesList = [
       'Flexible night or morning turnover windows to fit hospitality operations'
     ],
     // Restaurante / Talheres e prato com brilho de limpeza
-    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#F5D327" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
+    iconSvg: `<svg viewBox="0 0 64 64" fill="none" stroke="#237D86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12">
       <!-- Dining Plate -->
       <circle cx="32" cy="34" r="12"/>
       <circle cx="32" cy="34" r="8"/>
