@@ -1,5 +1,5 @@
 // NC ProCleaning Main JavaScript Interactions
-// Modelado a partir dos padrões da Skill alicerce-mota-layout
+// Modelado a partir dos padrões da Skill alicerce-mota-layout (v2.0)
 
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Dynamic Header Scroll Detection (Mota threshold: 80px)
@@ -70,23 +70,184 @@ document.addEventListener('DOMContentLoaded', () => {
 
         otherTrigger.setAttribute('aria-expanded', 'false');
         otherContent.style.maxHeight = null;
-        otherIcon.classList.remove('rotate-45', 'bg-[#397F87]', 'text-white');
-        otherIcon.classList.add('bg-gray-100', 'text-gray-500');
-        otherItem.classList.remove('border-[#397F87]/50', 'shadow-md');
+        otherIcon.classList.remove('rotate-45', 'bg-[#237D86]', 'text-white');
+        otherIcon.classList.add('bg-[#EAF5F6]', 'text-[#237D86]');
+        otherItem.classList.remove('border-[#237D86]', 'shadow-md');
       });
 
       // Toggle current
       if (!isExpanded) {
         trigger.setAttribute('aria-expanded', 'true');
         content.style.maxHeight = content.scrollHeight + 'px';
-        icon.classList.remove('bg-gray-100', 'text-gray-500');
-        icon.classList.add('rotate-45', 'bg-[#397F87]', 'text-white');
-        item.classList.add('border-[#397F87]/50', 'shadow-md');
+        icon.classList.remove('bg-[#EAF5F6]', 'text-[#237D86]');
+        icon.classList.add('rotate-45', 'bg-[#237D86]', 'text-white');
+        item.classList.add('border-[#237D86]', 'shadow-md');
       }
     });
   });
 
-  // 4. Free Estimate Form Handling
+  // 4. Interactive Services Modal System
+  const servicesData = {
+    'office-cleaning': {
+      title: 'Office Cleaning',
+      headline: 'Professional Cleaning for Productive Workspaces',
+      description: 'Support a cleaner, healthier, and more welcoming workplace with commercial cleaning services suited to professional office environments and corporate suites.',
+      features: [
+        'Dedicated care for conference rooms, executive suites, and shared desks',
+        'High-touch surface sanitization for reception areas and workstations',
+        'Flexible scheduling (daily, evening, or weekly) to minimize disruptions'
+      ],
+      formValue: 'Office Cleaning'
+    },
+    'school-cleaning': {
+      title: 'School Cleaning',
+      headline: 'Safe, Clean & Welcoming Educational Facilities',
+      description: 'A clean and organized environment helps schools and learning centers maintain pristine, healthy spaces for students, educators, staff, and visitors.',
+      features: [
+        'Detailed cleaning for classrooms, corridors, faculty lounges, and common halls',
+        'Strict hygiene routines tailored for high-traffic educational properties',
+        'Consistent and dependable staff adhering to commercial security protocols'
+      ],
+      formValue: 'School Cleaning'
+    },
+    'commercial-building-cleaning': {
+      title: 'Commercial Building Cleaning',
+      headline: 'Comprehensive Care for Multi-Tenant & Commercial Properties',
+      description: 'Reliable cleaning solutions for commercial facilities and property managers, helping maintain an immaculate professional presentation throughout the building.',
+      features: [
+        'Lobby, elevator, stairway, and main entrance maintenance',
+        'Multi-floor common area care and dependable scheduled janitorial services',
+        'Service scopes customized around building operational hours and tenant traffic'
+      ],
+      formValue: 'Commercial Building Cleaning'
+    },
+    'restaurant-cleaning': {
+      title: 'Restaurant Cleaning',
+      headline: 'Spotless Presentation for Commercial Dining Spaces',
+      description: 'Keep your dining room, bar area, and guest spaces looking clean, organized, and inviting with commercial cleaning services designed around hospitality needs.',
+      features: [
+        'Detailed front-of-house floor care, dining area sanitization, and lobby presentation',
+        'Restroom hygiene and trash management tailored for evening or early morning schedules',
+        'Service scope discussed according to your restaurant facility requirements'
+      ],
+      formValue: 'Restaurant Cleaning'
+    }
+  };
+
+  const serviceModal = document.getElementById('service-modal');
+  const modalBackdrop = document.getElementById('modal-backdrop');
+  const modalContainer = document.getElementById('modal-container');
+  const modalTitle = document.getElementById('modal-title');
+  const modalHeadline = document.getElementById('modal-headline');
+  const modalDescription = document.getElementById('modal-description');
+  const modalFeatures = document.getElementById('modal-features');
+  const modalEstimateBtn = document.getElementById('modal-estimate-btn');
+  const modalCloseBtn = document.getElementById('modal-close-btn');
+  const modalCancelBtn = document.getElementById('modal-cancel-btn');
+
+  let activeTriggerElement = null;
+
+  const openServiceModal = (serviceKey, triggerEl) => {
+    const data = servicesData[serviceKey];
+    if (!data || !serviceModal) return;
+
+    activeTriggerElement = triggerEl;
+
+    // Fill modal data
+    if (modalTitle) modalTitle.textContent = data.title;
+    if (modalHeadline) modalHeadline.textContent = data.headline;
+    if (modalDescription) modalDescription.textContent = data.description;
+    if (modalFeatures) {
+      modalFeatures.innerHTML = data.features.map(feat => `
+        <li class="flex items-start gap-3 text-sm text-[#1C3543]">
+          <span class="w-5 h-5 rounded-full bg-[#EAF5F6] text-[#237D86] flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+          </span>
+          <span>${feat}</span>
+        </li>
+      `).join('');
+    }
+
+    if (modalEstimateBtn) {
+      modalEstimateBtn.setAttribute('data-service', data.formValue);
+    }
+
+    // Show modal
+    serviceModal.classList.remove('hidden');
+    document.body.classList.add('modal-open');
+    if (modalCloseBtn) modalCloseBtn.focus();
+  };
+
+  const closeServiceModal = () => {
+    if (!serviceModal) return;
+
+    serviceModal.classList.add('hidden');
+    document.body.classList.remove('modal-open');
+    if (activeTriggerElement) {
+      activeTriggerElement.focus();
+    }
+  };
+
+  // Attach click to all service icon cards and buttons with data-service-trigger
+  document.querySelectorAll('[data-service-trigger]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const serviceKey = el.getAttribute('data-service-trigger');
+      openServiceModal(serviceKey, el);
+    });
+
+    // Keyboard support (Enter/Space on service-icon-card)
+    el.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        const serviceKey = el.getAttribute('data-service-trigger');
+        openServiceModal(serviceKey, el);
+      }
+    });
+  });
+
+  if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeServiceModal);
+  if (modalCancelBtn) modalCancelBtn.addEventListener('click', closeServiceModal);
+  if (modalBackdrop) modalBackdrop.addEventListener('click', closeServiceModal);
+
+  // Close with Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && serviceModal && !serviceModal.classList.contains('hidden')) {
+      closeServiceModal();
+    }
+  });
+
+  // Modal CTA button -> select service and navigate to estimate form
+  if (modalEstimateBtn) {
+    modalEstimateBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const selectedService = modalEstimateBtn.getAttribute('data-service');
+      closeServiceModal();
+
+      // Set property type or cleaning requirement accordingly in form
+      const propertyTypeSelect = document.getElementById('propertyType');
+      const cleaningReqSelect = document.getElementById('cleaningRequirements');
+
+      if (propertyTypeSelect) {
+        if (selectedService === 'School Cleaning') propertyTypeSelect.value = 'School';
+        else if (selectedService === 'Office Cleaning') propertyTypeSelect.value = 'Office';
+        else if (selectedService === 'Commercial Building Cleaning') propertyTypeSelect.value = 'Commercial Building';
+        else if (selectedService === 'Restaurant Cleaning') propertyTypeSelect.value = 'Restaurant';
+      }
+
+      // Smooth scroll to estimate form
+      const estimateSection = document.getElementById('estimate');
+      if (estimateSection) {
+        setTimeout(() => {
+          estimateSection.scrollIntoView({ behavior: 'smooth' });
+          const fullNameInput = document.getElementById('fullName');
+          if (fullNameInput) fullNameInput.focus();
+        }, 300);
+      }
+    });
+  }
+
+  // 5. Free Estimate Form Handling with Validation & Direct WhatsApp Integration
   const estimateForm = document.getElementById('estimate-form');
   const formFeedback = document.getElementById('form-feedback');
   const submitBtn = document.getElementById('submit-btn');
@@ -183,14 +344,15 @@ document.addEventListener('DOMContentLoaded', () => {
       formFeedback.className = 'mb-6 p-4 rounded-xl text-sm font-medium bg-red-950/70 border border-red-500/50 text-red-200';
       formFeedback.innerHTML = message;
     } else {
-      formFeedback.className = 'mb-6 p-6 rounded-2xl text-sm font-medium bg-[#142A3A] border border-[#397F87] text-white shadow-xl';
+      formFeedback.className = 'mb-6 p-6 rounded-2xl text-sm font-medium bg-[#1C3543] border border-[#237D86] text-white shadow-xl';
       formFeedback.innerHTML = message;
     }
     formFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
   function generateWhatsAppLink(data) {
-    const targetPhone = '19512190248';
+    // Official Updated Phone: +1 (951) 219-9248 -> 19512199248
+    const targetPhone = '19512199248';
     const message = 
 `*NEW COMMERCIAL ESTIMATE REQUEST — NC PROCLEANING*
 

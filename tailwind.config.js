@@ -7,6 +7,20 @@ export default {
   theme: {
     extend: {
       colors: {
+        brand: {
+          bg: '#F7FBFC',
+          card: '#FFFFFF',
+          subtle: '#EAF5F6',
+          ice: '#DCEFF2',
+          teal: '#237D86',
+          tealHover: '#1B656D',
+          tealSoft: '#65AEB6',
+          navy: '#1C3543',
+          navyMuted: '#2B4A5C',
+          textSecondary: '#617581',
+          border: '#DFE9EC',
+          borderSubtle: '#EDF3F5',
+        },
         navy: {
           950: '#091118',
           900: '#0d1720',
@@ -25,16 +39,16 @@ export default {
           600: '#64748b'
         },
         accent: {
-          teal: '#397F87',
-          tealHover: '#2d676e',
-          tealGlow: 'rgba(57, 127, 135, 0.25)',
-          tealLight: 'rgba(57, 127, 135, 0.12)'
+          teal: '#237D86',
+          tealHover: '#1B656D',
+          tealGlow: 'rgba(35, 125, 134, 0.25)',
+          tealLight: 'rgba(35, 125, 134, 0.10)'
         },
         canvas: {
-          light: '#f9f8f5',
+          light: '#F7FBFC',
           card: '#ffffff',
-          accent: '#f2f0ea',
-          border: 'rgba(0, 0, 0, 0.06)'
+          accent: '#EAF5F6',
+          border: '#DFE9EC'
         }
       },
       fontFamily: {
