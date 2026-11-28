@@ -108,7 +108,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 5. Interactive Service Modal Component (The Maids Visuals + WhatsApp Direct)
   const serviceModal = document.getElementById('service-modal');
-  const modalBackdrop = document.getElementById('modal-backdrop');
   const modalContainer = document.getElementById('modal-container');
   const modalIconContainer = document.getElementById('modal-icon-container');
   const modalTitle = document.getElementById('modal-title');
@@ -118,9 +117,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalWhatsappBtn = document.getElementById('modal-whatsapp-btn');
   const modalEstimateFormBtn = document.getElementById('modal-estimate-form-btn');
   const modalCloseBtn = document.getElementById('modal-close-btn');
-  const modalCancelBtn = document.getElementById('modal-cancel-btn');
 
   let activeTriggerElement = null;
+  let savedScrollPosition = 0;
 
   const openServiceModal = (serviceId, triggerEl) => {
     const data = servicesList.find(s => s.id === serviceId);
@@ -160,10 +159,10 @@ document.addEventListener('DOMContentLoaded', () => {
       modalEstimateFormBtn.setAttribute('data-service-name', data.name);
     }
 
-    // Show modal with accessibility
+    // Show modal cleanly in fixed viewport
     serviceModal.classList.remove('hidden');
     document.body.classList.add('modal-open');
-    if (modalCloseBtn) modalCloseBtn.focus();
+    if (modalCloseBtn) modalCloseBtn.focus({ preventScroll: true });
   };
 
   const closeServiceModal = () => {
@@ -171,24 +170,39 @@ document.addEventListener('DOMContentLoaded', () => {
 
     serviceModal.classList.add('hidden');
     document.body.classList.remove('modal-open');
+
     if (activeTriggerElement) {
-      activeTriggerElement.focus();
+      activeTriggerElement.focus({ preventScroll: true });
     }
   };
 
-  // Attach event delegation for service triggers
+  // Attach event delegation for service triggers with stopPropagation and preventDefault
   document.addEventListener('click', (e) => {
     const trigger = e.target.closest('[data-service-trigger]');
     if (trigger) {
       e.preventDefault();
+      e.stopPropagation();
       const serviceId = trigger.getAttribute('data-service-trigger');
       openServiceModal(serviceId, trigger);
     }
   });
 
-  if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeServiceModal);
-  if (modalCancelBtn) modalCancelBtn.addEventListener('click', closeServiceModal);
-  if (modalBackdrop) modalBackdrop.addEventListener('click', closeServiceModal);
+  if (modalCloseBtn) {
+    modalCloseBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      closeServiceModal();
+    });
+  }
+
+  // Click on background overlay closes modal, click inside container does nothing
+  if (serviceModal) {
+    serviceModal.addEventListener('click', (e) => {
+      if (e.target === serviceModal) {
+        closeServiceModal();
+      }
+    });
+  }
 
   // Close with Escape key
   document.addEventListener('keydown', (e) => {
