@@ -191,9 +191,90 @@
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* Service Icon Catalog (The Maids Visual Language) */
+.service-catalog-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 8px 4px;
+  border-radius: 16px;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.service-catalog-item:hover,
+.service-catalog-item:focus-visible {
+  transform: translateY(-4px);
+}
+
+.service-catalog-item:focus-visible .service-catalog-icon {
+  ring: 3px solid #237D86;
+  box-shadow: 0 0 0 4px rgba(35, 125, 134, 0.25);
+}
+
+.service-catalog-icon {
+  width: 82px;
+  height: 82px;
+  background-color: #374A82;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(55, 74, 130, 0.25);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 640px) {
+  .service-catalog-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .service-catalog-icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+  }
+}
+
+.service-catalog-item:hover .service-catalog-icon {
+  background-color: #2F4073;
+  transform: scale(1.05);
+  box-shadow: 0 8px 22px rgba(55, 74, 130, 0.35);
+}
+
+.service-catalog-title {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #1C3543;
+  margin-top: 10px;
+  transition: color 0.2s ease;
+  word-break: normal;
+}
+
+@media (min-width: 640px) {
+  .service-catalog-title {
+    font-size: 14.5px;
+    margin-top: 12px;
+  }
+}
+
+.service-catalog-item:hover .service-catalog-title {
+  color: #237D86;
+}
+
 /* Modal Transitions */
 .modal-overlay {
-  background-color: rgba(15, 28, 36, 0.65);
+  background-color: rgba(15, 28, 36, 0.72);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1);

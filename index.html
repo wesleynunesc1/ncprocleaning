@@ -355,301 +355,32 @@
     </section>
 
     <!-- ========================================================
-         03. NEW SECTION: CLEANING SERVICES WE OFFER (Interactive SVG Grid)
+         03. CLEANING SERVICES WE OFFER (The Maids Visual Reference)
+         - 3 columns mobile strict fidelity
+         - 4 columns tablet / 5 columns desktop
+         - Blue square icons (#374A82) + Yellow lines (#F5D327)
+         - Centered titles underneath
+         - Interactive modal with WhatsApp direct quote link
          ======================================================== -->
     <section id="services-overview" class="py-16 sm:py-20 lg:py-24 bg-white border-b border-[#DFE9EC]">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <!-- Section Header -->
-        <div class="text-center max-w-3xl mx-auto mb-14 lg:mb-16">
-          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#237D86] block mb-3">FACILITY SOLUTIONS</span>
-          <h2
-            class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#1C3543] tracking-tight leading-[1.16] font-display">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+
+        <!-- Top Header & Subtitle following exact visual reference -->
+        <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#D9531E] sm:text-[#C84A1A] tracking-wider uppercase font-display">
             CLEANING SERVICES WE OFFER
           </h2>
-          <p class="text-base sm:text-lg text-[#617581] leading-relaxed mt-4">
-            Reliable, tailored commercial cleaning solutions designed for businesses, schools, and facilities in Greater Boston. Click any service to view full specifications.
+          <p class="text-xs sm:text-sm text-[#788896] italic mt-2">
+            *services offered vary by location
           </p>
+          <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-gray-300 to-transparent mx-auto mt-4"></div>
         </div>
 
-        <!-- 4 Services Icon Cards Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-
-          <!-- 01: Office Cleaning -->
-          <div
-            data-service-trigger="office-cleaning"
-            class="service-icon-card p-8 rounded-[24px] cursor-pointer group flex flex-col justify-between"
-            tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Office Cleaning Details">
-            <div>
-              <div class="service-icon-box mb-6">
-                <!-- Desk / Workspace Minimal SVG Icon -->
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 7h18M5 7v10m14-10v10M8 7v4m8-4v4m-5 9h2" />
-                  <rect x="4" y="3" width="16" height="4" rx="1" stroke-width="1.8" />
-                </svg>
-              </div>
-              <span class="text-xs font-bold tracking-wider uppercase text-[#237D86] block mb-2">Workspaces</span>
-              <h3 class="text-xl font-bold text-[#1C3543] font-display mb-3 group-hover:text-[#237D86] transition-colors">
-                Office Cleaning
-              </h3>
-              <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                Creating clean, healthy, and organized workspaces that boost productivity and present a flawless corporate image.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#237D86] flex items-center gap-1.5 group-hover:gap-2.5 transition-all">
-                <span>View Details</span>
-                <span aria-hidden="true">&rarr;</span>
-              </span>
-              <span class="w-7 h-7 rounded-full bg-[#EAF5F6] group-hover:bg-[#237D86] group-hover:text-white text-[#237D86] flex items-center justify-center text-xs transition-colors">
-                +
-              </span>
-            </div>
-          </div>
-
-          <!-- 02: School Cleaning -->
-          <div
-            data-service-trigger="school-cleaning"
-            class="service-icon-card p-8 rounded-[24px] cursor-pointer group flex flex-col justify-between"
-            tabindex="0" role="button" aria-haspopup="dialog" aria-label="View School Cleaning Details">
-            <div>
-              <div class="service-icon-box mb-6">
-                <!-- Academic / School Facility SVG Icon -->
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14v7" />
-                </svg>
-              </div>
-              <span class="text-xs font-bold tracking-wider uppercase text-[#237D86] block mb-2">Educational</span>
-              <h3 class="text-xl font-bold text-[#1C3543] font-display mb-3 group-hover:text-[#237D86] transition-colors">
-                School Cleaning
-              </h3>
-              <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                Sanitizing classrooms, hallways, restrooms, and administrative areas to promote safe learning environments.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#237D86] flex items-center gap-1.5 group-hover:gap-2.5 transition-all">
-                <span>View Details</span>
-                <span aria-hidden="true">&rarr;</span>
-              </span>
-              <span class="w-7 h-7 rounded-full bg-[#EAF5F6] group-hover:bg-[#237D86] group-hover:text-white text-[#237D86] flex items-center justify-center text-xs transition-colors">
-                +
-              </span>
-            </div>
-          </div>
-
-          <!-- 03: Commercial Building Cleaning -->
-          <div
-            data-service-trigger="commercial-building-cleaning"
-            class="service-icon-card p-8 rounded-[24px] cursor-pointer group flex flex-col justify-between"
-            tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Commercial Building Cleaning Details">
-            <div>
-              <div class="service-icon-box mb-6">
-                <!-- High-rise Building SVG Icon -->
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0H5m14 0h2m-16 0H3m5-14h2m-2 4h2m-2 4h2m-2 4h2m6-12h2m-2 4h2m-2 4h2m-2 4h2" />
-                </svg>
-              </div>
-              <span class="text-xs font-bold tracking-wider uppercase text-[#237D86] block mb-2">Facilities</span>
-              <h3 class="text-xl font-bold text-[#1C3543] font-display mb-3 group-hover:text-[#237D86] transition-colors">
-                Commercial Buildings
-              </h3>
-              <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                Full-facility maintenance for lobbies, multi-tenant corridors, elevators, and executive properties.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#237D86] flex items-center gap-1.5 group-hover:gap-2.5 transition-all">
-                <span>View Details</span>
-                <span aria-hidden="true">&rarr;</span>
-              </span>
-              <span class="w-7 h-7 rounded-full bg-[#EAF5F6] group-hover:bg-[#237D86] group-hover:text-white text-[#237D86] flex items-center justify-center text-xs transition-colors">
-                +
-              </span>
-            </div>
-          </div>
-
-          <!-- 04: Restaurant Cleaning -->
-          <div
-            data-service-trigger="restaurant-cleaning"
-            class="service-icon-card p-8 rounded-[24px] cursor-pointer group flex flex-col justify-between"
-            tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Restaurant Cleaning Details">
-            <div>
-              <div class="service-icon-box mb-6">
-                <!-- Dining / Restaurant Utensils Minimal SVG Icon -->
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
-                </svg>
-              </div>
-              <span class="text-xs font-bold tracking-wider uppercase text-[#237D86] block mb-2">Hospitality</span>
-              <h3 class="text-xl font-bold text-[#1C3543] font-display mb-3 group-hover:text-[#237D86] transition-colors">
-                Restaurant Cleaning
-              </h3>
-              <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                Deep sanitation of dining rooms, service counters, bar spaces, and commercial back-of-house areas.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#237D86] flex items-center gap-1.5 group-hover:gap-2.5 transition-all">
-                <span>View Details</span>
-                <span aria-hidden="true">&rarr;</span>
-              </span>
-              <span class="w-7 h-7 rounded-full bg-[#EAF5F6] group-hover:bg-[#237D86] group-hover:text-white text-[#237D86] flex items-center justify-center text-xs transition-colors">
-                +
-              </span>
-            </div>
-          </div>
-
+        <!-- 21 Services Grid: 3 cols mobile, 4 cols sm/md, 5 cols lg/xl -->
+        <div id="services-catalog-grid" class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 gap-x-2 sm:gap-x-6 lg:gap-x-8 gap-y-8 sm:gap-y-12 items-start justify-items-center">
+          <!-- Dynamically populated via main.js from servicesList (21 services) -->
         </div>
 
-        <!-- Note & Direct Estimate Prompt -->
-        <div class="mt-12 text-center">
-          <p class="text-xs text-[#617581] tracking-wide inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#EAF5F6] border border-[#DFE9EC]">
-            <span class="w-2 h-2 rounded-full bg-[#237D86]"></span>
-            <span>Looking for a custom maintenance frequency? We build scheduled programs tailored to your facility.</span>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         04. DETAILED SERVICES BENTO (Light Clean Aesthetic)
-         ======================================================== -->
-    <section id="services" class="py-16 sm:py-20 lg:py-28 bg-[#F7FBFC]">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <!-- Section Header -->
-        <div class="text-center max-w-2xl mx-auto mb-14 lg:mb-18">
-          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#237D86] block mb-3">WHAT WE DO</span>
-          <h2
-            class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1C3543] tracking-tight leading-[1.14] font-display">
-            Dedicated Commercial Cleaning Scopes.
-          </h2>
-          <p class="text-base sm:text-lg text-[#617581] leading-relaxed mt-4">
-            We deliver reliable commercial cleaning designed specifically around the operational needs of businesses and institutions across Greater Boston.
-          </p>
-        </div>
-
-        <!-- 4 Bento Cards (2x2 Grid) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-
-          <!-- Card 01: School Cleaning -->
-          <div
-            class="group relative overflow-hidden rounded-[24px] bg-white border border-[#DFE9EC] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-            <div class="relative h-[240px] sm:h-[280px] overflow-hidden">
-              <img src="/images/school-cleaning.jpg" alt="Clean and organized classroom corridor"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#1C3543]/80 via-[#1C3543]/30 to-transparent"></div>
-              <span
-                class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/95 backdrop-blur-sm text-[#1C3543]">
-                01 — Educational
-              </span>
-            </div>
-            <div class="p-8 flex-1 flex flex-col justify-between bg-white">
-              <div>
-                <h3 class="text-2xl font-bold text-[#1C3543] mb-3 font-display">School Cleaning</h3>
-                <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                  A clean, organized environment helps schools maintain welcoming spaces for students, staff, and visitors with high-touch surface disinfection.
-                </p>
-              </div>
-              <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-                <button type="button" data-service-trigger="school-cleaning"
-                  class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#237D86] hover:text-[#185b62] transition-colors group-hover:translate-x-1 duration-200">
-                  <span>READ SPECIFICATIONS</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 02: Commercial Building Cleaning -->
-          <div
-            class="group relative overflow-hidden rounded-[24px] bg-white border border-[#DFE9EC] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-            <div class="relative h-[240px] sm:h-[280px] overflow-hidden">
-              <img src="/images/building-cleaning.jpg" alt="Modern corporate building interior lobby"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#1C3543]/80 via-[#1C3543]/30 to-transparent"></div>
-              <span
-                class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/95 backdrop-blur-sm text-[#1C3543]">
-                02 — Facilities
-              </span>
-            </div>
-            <div class="p-8 flex-1 flex flex-col justify-between bg-white">
-              <div>
-                <h3 class="text-2xl font-bold text-[#1C3543] mb-3 font-display">Commercial Building Cleaning</h3>
-                <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                  Complete maintenance for lobbies, shared corporate corridors, elevator banks, and multi-tenant facilities ensuring prestigious presentation.
-                </p>
-              </div>
-              <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-                <button type="button" data-service-trigger="commercial-building-cleaning"
-                  class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#237D86] hover:text-[#185b62] transition-colors group-hover:translate-x-1 duration-200">
-                  <span>READ SPECIFICATIONS</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 03: Office Cleaning -->
-          <div
-            class="group relative overflow-hidden rounded-[24px] bg-white border border-[#DFE9EC] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-            <div class="relative h-[240px] sm:h-[280px] overflow-hidden">
-              <img src="/images/office-cleaning.jpg" alt="Pristine professional office workspace"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#1C3543]/80 via-[#1C3543]/30 to-transparent"></div>
-              <span
-                class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/95 backdrop-blur-sm text-[#1C3543]">
-                03 — Workspaces
-              </span>
-            </div>
-            <div class="p-8 flex-1 flex flex-col justify-between bg-white">
-              <div>
-                <h3 class="text-2xl font-bold text-[#1C3543] mb-3 font-display">Office Cleaning</h3>
-                <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                  Support a healthier and more productive workplace with tailored janitorial service suited to professional executive suites.
-                </p>
-              </div>
-              <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-                <button type="button" data-service-trigger="office-cleaning"
-                  class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#237D86] hover:text-[#185b62] transition-colors group-hover:translate-x-1 duration-200">
-                  <span>READ SPECIFICATIONS</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 04: Restaurant Cleaning (Confirmed 4th Service) -->
-          <div
-            class="group relative overflow-hidden rounded-[24px] bg-white border border-[#DFE9EC] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-            <div class="relative h-[240px] sm:h-[280px] overflow-hidden">
-              <img src="/images/restaurant-cleaning.jpg" alt="Spotless modern restaurant dining room and bar"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#1C3543]/80 via-[#1C3543]/30 to-transparent"></div>
-              <span
-                class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/95 backdrop-blur-sm text-[#1C3543]">
-                04 — Dining & Hospitality
-              </span>
-            </div>
-            <div class="p-8 flex-1 flex flex-col justify-between bg-white">
-              <div>
-                <h3 class="text-2xl font-bold text-[#1C3543] mb-3 font-display">Restaurant Cleaning</h3>
-                <p class="text-sm text-[#617581] leading-relaxed mb-6">
-                  Specialized commercial cleaning for dining areas, floors, restrooms, and food prep environments with rigorous hygiene standards.
-                </p>
-              </div>
-              <div class="pt-4 border-t border-[#DFE9EC] flex items-center justify-between">
-                <button type="button" data-service-trigger="restaurant-cleaning"
-                  class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#237D86] hover:text-[#185b62] transition-colors group-hover:translate-x-1 duration-200">
-                  <span>READ SPECIFICATIONS</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-        </div>
       </div>
     </section>
 
@@ -1414,11 +1145,11 @@
   </main>
 
   <!-- ========================================================
-       12. INTERACTIVE SERVICE MODAL COMPONENT (Accessible & Reusable)
+       12. INTERACTIVE SERVICE MODAL COMPONENT (The Maids Visuals + WhatsApp Direct)
        ======================================================== -->
   <div id="service-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
-    <div id="modal-backdrop" class="fixed inset-0 bg-[#091118]/70 backdrop-blur-sm transition-opacity"></div>
-    <div id="modal-container" class="modal-container max-w-xl w-full p-6 sm:p-8 rounded-[24px] shadow-2xl relative z-10">
+    <div id="modal-backdrop" class="fixed inset-0 bg-[#0F1C24]/75 backdrop-blur-sm transition-opacity"></div>
+    <div id="modal-container" class="modal-container max-w-lg w-full bg-white p-6 sm:p-8 rounded-[24px] shadow-2xl relative z-10 mx-4 max-h-[90vh] overflow-y-auto">
       
       <!-- Close Button -->
       <button id="modal-close-btn" class="absolute top-5 right-5 p-2 rounded-full text-[#617581] hover:text-[#1C3543] hover:bg-[#EAF5F6] transition-colors focus:outline-none focus:ring-2 focus:ring-[#237D86]" aria-label="Close modal">
@@ -1429,32 +1160,35 @@
 
       <!-- Modal Badge & Titles -->
       <div class="mb-5 pr-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#237D86] block mb-1">SERVICE SPECIFICATIONS</span>
+        <span class="text-[11px] font-bold uppercase tracking-wider text-[#237D86] block mb-1">SERVICE OVERVIEW</span>
         <h3 id="modal-title" class="text-2xl sm:text-3xl font-extrabold text-[#1C3543] font-display">Service Name</h3>
-        <p id="modal-headline" class="text-sm font-semibold text-[#65AEB6] mt-1">Subtitle</p>
+        <p id="modal-headline" class="text-sm font-medium text-[#237D86] italic mt-1">Subtitle</p>
       </div>
 
       <!-- Service Description -->
-      <p id="modal-description" class="text-sm sm:text-base text-[#617581] leading-relaxed mb-6 border-y border-[#DFE9EC] py-4">
+      <p id="modal-description" class="text-sm text-[#617581] leading-relaxed mb-6 border-y border-[#DFE9EC] py-4">
         Description
       </p>
 
-      <!-- Key Deliverables / Benefits -->
+      <!-- Key Deliverables / Features List -->
       <div class="mb-8">
-        <h4 class="text-xs font-bold uppercase tracking-wider text-[#1C3543] mb-3">Key Deliverables & Standards</h4>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-[#1C3543] mb-3">What Is Included</h4>
         <ul id="modal-features" class="space-y-2.5">
           <!-- Populated dynamically via JS -->
         </ul>
       </div>
 
-      <!-- Action Footer -->
-      <div class="flex flex-col sm:flex-row items-center gap-3 pt-4 border-t border-[#DFE9EC]">
-        <button id="modal-estimate-btn" type="button" class="btn-primary-teal h-12 w-full sm:w-auto px-7 rounded-full text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2">
-          <span>GET A FREE ESTIMATE</span>
-          <span aria-hidden="true">&rarr;</span>
-        </button>
-        <button id="modal-cancel-btn" type="button" class="h-12 w-full sm:w-auto px-6 rounded-full text-xs font-bold uppercase tracking-wider text-[#617581] hover:text-[#1C3543] hover:bg-[#EAF5F6] transition-colors">
-          Close Window
+      <!-- Action Footer with WhatsApp Direct Quote -->
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-4 border-t border-[#DFE9EC]">
+        <a id="modal-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" 
+          class="btn-primary-teal h-12 px-6 rounded-full text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 shadow-md">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.698.077-2.228-.546-1.956-.799-3.21-2.776-3.308-2.905-.098-.129-.785-1.045-.785-1.993 0-.948.497-1.414.673-1.609.176-.195.385-.245.513-.245.129 0 .257.002.368.007.12.006.279-.046.438.334.164.391.562 1.368.61 1.468.049.099.082.215.016.345-.065.13-.098.21-.194.323-.098.113-.207.253-.295.339-.1.099-.204.207-.088.406.116.199.516.852 1.109 1.38.763.679 1.405.889 1.605.989.199.099.316.082.433-.049.117-.13.501-.582.634-.781.134-.199.268-.166.451-.099.183.066 1.16.547 1.36.646.199.099.332.148.381.232.049.083.049.48-.095.885z"/>
+          </svg>
+          <span>GET A FREE QUOTE</span>
+        </a>
+        <button id="modal-estimate-form-btn" type="button" class="h-12 px-5 rounded-full text-xs font-bold uppercase tracking-wider text-[#237D86] hover:bg-[#EAF5F6] border border-[#DFE9EC] transition-colors">
+          Online Form
         </button>
       </div>
 
